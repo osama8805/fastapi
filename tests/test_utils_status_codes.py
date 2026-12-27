@@ -21,3 +21,5 @@ def test_an_informational_code_below_two_hundred_carries_no_body(status_code):
     assert is_body_allowed_for_status_code(status_code) is False
 
 <!-- review probe 2026-12-27T13:42:35Z -->
+
+<!-- delivery probe 2026-12-27T13:49:02Z -->
