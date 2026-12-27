@@ -41,7 +41,13 @@ def is_body_allowed_for_status_code(status_code: int | str | None) -> bool:
 
 
 def get_path_param_names(path: str) -> set[str]:
-    return set(re.findall("{(.*?)}", path))
+    """The names of the path parameters in a route path.
+
+    Empty braces are not a parameter: a path written as `/items/{}` would otherwise name a parameter
+    the empty string, and every later step that looks the name up fails on a key that cannot be a
+    Python identifier.
+    """
+    return {name for name in re.findall("{(.*?)}", path) if name}
 
 
 _invalid_args_message = (
