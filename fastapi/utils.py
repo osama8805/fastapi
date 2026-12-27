@@ -24,6 +24,13 @@ if TYPE_CHECKING:  # pragma: nocover
 
 
 def is_body_allowed_for_status_code(status_code: int | str | None) -> bool:
+    """Whether a response with this status code may carry a body.
+
+    The OpenAPI wildcards (`default` and `1XX` through `5XX`) are allowed: they stand for a range,
+    and a range that includes a code without a body cannot be narrowed here. The codes the HTTP
+    specification says must not carry one - 204, 205 and 304 - are refused whatever the annotation
+    says, and so is any informational code below 200.
+    """
     if status_code is None:
         return True
     # Ref: https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.1.0.md#patterned-fields-1
