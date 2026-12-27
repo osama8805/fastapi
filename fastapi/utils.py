@@ -140,4 +140,3 @@ def get_value_or_default(
         if not isinstance(item, DefaultPlaceholder):
             return item
     return first_item
-<!-- acceptance review head 2026-12-27T22:47:05Z -->
