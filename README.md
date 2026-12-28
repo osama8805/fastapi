@@ -533,3 +533,5 @@ Additional optional FastAPI dependencies:
 This project is licensed under the terms of the MIT license.
 
 <!-- acceptance head for the pip-bootstrap review, 2026-12-28 -->
+
+<!-- acceptance head 2 for the pip-bootstrap review, 2026-12-28 -->
