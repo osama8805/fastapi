@@ -537,3 +537,5 @@ This project is licensed under the terms of the MIT license.
 <!-- acceptance head 2 for the pip-bootstrap review, 2026-12-28 -->
 
 <!-- acceptance head 3 for the pip-bootstrap review, 2026-12-28 -->
+
+<!-- acceptance head 4 for the pip-bootstrap review, 2026-12-28 -->
